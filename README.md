@@ -1,8 +1,8 @@
-# IG Stories to GDrive Fetcher
+# Harvard
 
 [![built with clasp]](https://github.com/google/clasp)
 [![code style: prettier]](https://github.com/prettier/prettier)
-![license: AGPL-3.0](https://img.shields.io/github/license/chriskyfung/AutoFetcher-IG-Stories-to-GDrive)
+![license: AGPL-3.0](https://img.shields.io/github/license/chriskyfung/Harvard)
 ![Health Status](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fscript.google.com%2Fmacros%2Fs%2FAKfycbydqk8NfrOWtfNjKtPOOCjAdzsUs2kIuAIlCUNF9H4XZEyEqXJkXihkhPijW_itxmGf%2Fexec&query=%24.health&label=health%20check&color=%24.color)
 ![Last Tested Date](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fscript.google.com%2Fmacros%2Fs%2FAKfycbydqk8NfrOWtfNjKtPOOCjAdzsUs2kIuAIlCUNF9H4XZEyEqXJkXihkhPijW_itxmGf%2Fexec&query=%24.date&label=last%20tested&color=9146ff)
 
@@ -80,7 +80,7 @@ This project is free and open-source. You can find the source code, the Google
 Sheet template, and the step-by-step instructions on how to use the tool in
 this repository. For more information, please visit the [project website].
 
-[project website]: https://chriskyfung.github.io/AutoFetcher-IG-Stories-to-GDrive/
+[project website]: https://chriskyfung.github.io/Harvard/
 
 ## 🛹 Usage
 
@@ -130,7 +130,7 @@ ways:
   follow the example in the [Advanced Configurations] documentation page to get
   and call the functions from the IGSF object.
 
-  [Advanced Configurations]: https://chriskyfung.github.io/AutoFetcher-IG-Stories-to-GDrive/advanced-configurations/
+  [Advanced Configurations]: https://chriskyfung.github.io/Harvard/advanced-configurations/
 
 - **Deploy a new library**: Reuse your code across multiple projects
 
@@ -288,7 +288,7 @@ If you have any questions or problems with using our tool, please refer to our
 [FAQ section] on the project webpage. We have answered some of the most common
 questions, such as:
 
-[FAQ section]: https://chriskyfung.github.io/AutoFetcher-IG-Stories-to-GDrive/#-faq
+[FAQ section]: https://chriskyfung.github.io/Harvard/#-faq
 
 1. _How to get the required Instagram headers and cookie for the tool?_
 
