@@ -1,4 +1,4 @@
-# magicball
+# degasolv
 
 [![built with clasp]](https://github.com/google/clasp)
 [![code style: prettier]](https://github.com/prettier/prettier)
