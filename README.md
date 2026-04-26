@@ -1,18 +1,16 @@
----
-layout: page
-permalink: index.html
----
-
 # AutoFetcher for Saving IG Stories to GDrive
 
 A Google App Script for deploying a web application that automatically fetches the latest available IG Stories of a target Instagram user to your Google Drive.
 
 **AN IMPORTANT UPDATE ON 2020-06-02 T16:00:00 +08:00**
 
-<p style="color:red;">The version Build 2020.05.14 failed on 2020-06-02 due to the suspension of the download source, storydownloader.net. The data of IG stories has been changed to fetch from the official site in the new version Build 2020.06.02.</p>
+{:style="color:red;"}
+The version Build 2020.05.14 failed on 2020-06-02 due to the suspension of the download source, storydownloader.net. The data of IG stories has been changed to fetch from the official site in the new version Build 2020.06.02.
 
 **LAST UPDATE ON 2020-06-05 T11:50:00 +08:00**
-<p style="color:green;">The version Build 2020.05.14 works again as storydownloader.net resumed their service on 2020-06-05.
+
+{:style="color:green;"}
+The version Build 2020.05.14 works again as storydownloader.net resumed their service on 2020-06-05.
 
 ## How to Use
 
@@ -22,20 +20,20 @@ A Google App Script for deploying a web application that automatically fetches t
 
 3. Open `code.js` and replace the following variables with your own values, and save the file.
 
-```js
-// User-defined Variables
-var g_username = 'your username for this app';
-var g_password = 'your password for this app';
-var gdrive_id = 'your google drive folder id for storing the downloaded files';
-var lastlog_id = '<your google doc ID for storing last tracking log>';
-var historylog_id = '<your google doc ID for storing history log>';
-var crashReportEmail = '<your email for receiving crash report>';
-
-// New variables in Build 2020.06.02
-var fetchContentLog_id = '<your google doc ID for storing fetched Instgram JSON Data';
-var query_hash = '<your IG query_hash for story look up>';
-var COOKIE = 'IG Cookie in your web browser';
-```
+    ```js
+    // User-defined Variables
+    var g_username = 'your username for this app';
+    var g_password = 'your password for this app';
+    var gdrive_id = 'your google drive folder id for storing the downloaded files';
+    var lastlog_id = '<your google doc ID for storing last tracking log>';
+    var historylog_id = '<your google doc ID for storing history log>';
+    var crashReportEmail = '<your email for receiving crash report>';
+    
+    // New variables in Build 2020.06.02
+    var fetchContentLog_id = '<your google doc ID for storing fetched Instgram JSON     Data';
+    var query_hash = '<your IG query_hash for story look up>';
+    var COOKIE = 'IG Cookie in your web browser';
+    ```
 
 4. Deploy the updated App Script project as a web application, and authorize the app to read and write files in your Google Drive.
 
